@@ -1,0 +1,27 @@
+# Laravel
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+.env
+Homestead.yaml
+Homestead.json
+/.idea
+/.vscode
+/.phpunit.result.cache
+/.DS_Store
+
+# Logs & Cache
+/storage/logs/*
+/bootstrap/cache/*
+
+# Composer & NPM
+composer.lock
+package-lock.json
+yarn.lock
+
+# IDE
+*.sublime-workspace
+*.sublime-project
+*.iml
+*.swp
